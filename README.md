@@ -34,15 +34,6 @@ This project simulates a **Smart Irrigation System** through an interactive web 
 
 ---
 
-## 📸 Preview
-
-> Add screenshots here.
-
-| Dashboard | Weather | Irrigation |
-|-----------|----------|------------|
-| ![Dashboard](assets/images/dashboard.png) | ![Weather](assets/images/weather.png) | ![Control](assets/images/control.png) |
-
----
 
 ## 🧠 How It Works
 
