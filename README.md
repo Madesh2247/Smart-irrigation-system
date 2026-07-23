@@ -1,302 +1,169 @@
 # 🌱 Smart Irrigation System
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/AI-IoT-success?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python"/>
-
-<img src="https://img.shields.io/badge/Flask-Web%20Application-black?style=for-the-badge&logo=flask"/>
-
-<img src="https://img.shields.io/badge/MySQL-Database-orange?style=for-the-badge&logo=mysql"/>
-
-<img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge"/>
-
+  <img src="https://img.shields.io/badge/HTML-5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS-3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 </p>
-
-<h1 align="center">🌾 Smart Irrigation System using AI & IoT</h1>
 
 <p align="center">
-An intelligent irrigation solution that combines IoT sensors and weather forecasting to optimize water usage, improve crop health, and reduce water wastage.
+<b>An interactive Smart Irrigation Dashboard Simulation built using HTML, CSS and JavaScript.</b>
 </p>
 
 ---
 
-# 📖 About the Project
+## 📖 Overview
 
-Agriculture consumes a significant portion of the world's freshwater resources. Traditional irrigation methods often result in overwatering or underwatering due to the lack of real-time monitoring.
+This project simulates a **Smart Irrigation System** through an interactive web dashboard. It demonstrates how irrigation decisions can be automated using simulated soil moisture, weather conditions, crop requirements, and rule-based logic.
 
-The **Smart Irrigation System** addresses this challenge by integrating **IoT sensors**, **weather forecasting**, and **automation** to irrigate crops only when required.
-
-The system monitors soil conditions, analyzes environmental data, and helps farmers make informed irrigation decisions while conserving water.
+> **Note:** This project is a frontend simulation and does not connect to physical IoT hardware.
 
 ---
 
-# ✨ Features
+## ✨ Features
 
-* 🌱 Soil moisture monitoring
-* 🌡 Temperature monitoring
-* 💧 Automatic irrigation control
-* ☁ Weather forecast integration
-* 📊 Real-time monitoring dashboard
-* 📱 User-friendly web interface
-* 🔔 Smart notifications (if implemented)
-* ⚡ Energy-efficient automation
-* 🌍 Water conservation
-* 📈 Scalable architecture
+- 🌱 Soil moisture simulation
+- 🌡️ Temperature monitoring
+- ☁️ Weather forecast simulation
+- 🌾 Crop-specific moisture settings
+- 💧 Automatic & manual irrigation modes
+- 🤖 Smart irrigation decision engine
+- 📊 Interactive dashboard
+- 📝 Real-time activity log
+- 📱 Responsive interface
 
 ---
 
-# 🏗 System Architecture
+## 📸 Preview
+
+> Add screenshots here.
+
+| Dashboard | Weather | Irrigation |
+|-----------|----------|------------|
+| ![Dashboard](assets/images/dashboard.png) | ![Weather](assets/images/weather.png) | ![Control](assets/images/control.png) |
+
+---
+
+## 🧠 How It Works
 
 ```text
-          Weather API
-                │
-                ▼
-        Weather Forecast
-                │
-                ▼
- Soil Moisture Sensor
- Temperature Sensor
- Humidity Sensor
-                │
-                ▼
-      ESP8266 / Arduino
-                │
-                ▼
-        Flask Web Server
-                │
-                ▼
-         MySQL Database
-                │
-                ▼
-        Web Dashboard
-                │
-                ▼
-         Farmer / User
+User
+   │
+   ▼
+Dashboard Interface
+   │
+   ▼
+Sensor Simulation
+   │
+   ▼
+Smart Decision Engine
+   │
+   ▼
+Irrigation Controller
+   │
+   ▼
+System Log
 ```
+
+### Smart Decision Logic
+
+The application:
+
+1. Simulates soil moisture.
+2. Simulates temperature.
+3. Simulates weather.
+4. Checks crop requirements.
+5. Decides whether irrigation should start or stop.
+6. Updates the dashboard.
 
 ---
 
-# 🔄 System Workflow
+## ⚙️ Technologies
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+
+---
+
+## 📂 Project Structure
 
 ```text
-Collect Sensor Data
-        │
-        ▼
-Analyze Soil Moisture
-        │
-        ▼
-Fetch Weather Forecast
-        │
-        ▼
-Decision Making
-        │
-        ▼
-Pump ON / Pump OFF
-        │
-        ▼
-Update Dashboard
+Smart-irrigation-system/
+│
+├── index.html
+├── README.md
+└── assets/
+    ├── images/
+    ├── css/
+    └── js/
 ```
 
----
-
-# 🛠 Tech Stack
-
-### Programming Languages
-
-* Python
-* HTML
-* CSS
-* JavaScript
-
-### Framework
-
-* Flask
-
-### Database
-
-* MySQL
-
-### Hardware
-
-* ESP8266
-* Arduino
-* Soil Moisture Sensor
-* Temperature Sensor
-* Humidity Sensor
-* Water Pump Module
-
-### Tools
-
-* VS Code
-* Git
-* GitHub
+*(Update this tree if your repository structure changes.)*
 
 ---
 
-# 📂 Project Structure
+## 🚀 Getting Started
 
-```text
-Smart-Irrigation-System
-│
-├── static/
-│   ├── css/
-│   ├── js/
-│   └── images/
-│
-├── templates/
-│
-├── database/
-│
-├── app.py
-│
-├── requirements.txt
-│
-└── README.md
-```
-
-> Adjust the folder names if they differ from your actual repository.
-
----
-
-# 🚀 Installation
-
-## Clone Repository
+Clone the repository:
 
 ```bash
 git clone https://github.com/Madesh2247/Smart-irrigation-system.git
 ```
 
-Go to the project directory
+Open `index.html` in your browser.
 
-```bash
-cd Smart-irrigation-system
-```
-
-Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the application
-
-```bash
-python app.py
-```
+No installation or server is required.
 
 ---
 
-# 💻 Usage
+## 💡 Core JavaScript Functions
 
-1. Connect the IoT hardware.
-2. Start the Flask application.
-3. Open the dashboard in your browser.
-4. Monitor soil moisture and environmental conditions.
-5. Allow the system to automate irrigation based on configured thresholds.
-
----
-
-# 📷 Screenshots
-
-> Add screenshots here after uploading them.
-
-* 🏠 Home Page
-* 📊 Dashboard
-* 🌱 Sensor Monitoring
-* 💧 Irrigation Control
-* 📈 Analytics
+| Function | Purpose |
+|----------|---------|
+| `simulateSensorChange()` | Simulates moisture and temperature changes |
+| `updateWeather()` | Generates random weather conditions |
+| `updateCropSettings()` | Updates crop moisture thresholds |
+| `toggleIrrigation()` | Turns irrigation ON/OFF |
+| `checkAndAdjust()` | Runs smart irrigation decision logic |
+| `addLog()` | Adds activity entries to the system log |
 
 ---
 
-# 📊 Database
+## 🚀 Future Improvements
 
-If your project uses MySQL, briefly document your schema here.
-
-Example tables:
-
-* Users
-* SensorData
-* IrrigationLogs
-* WeatherData
-
-Replace these with the actual tables used in your project.
+- ESP32 / Arduino integration
+- Real soil moisture sensors
+- Weather API integration
+- Mobile app
+- Firebase cloud storage
+- Machine learning predictions
+- Water usage analytics
 
 ---
 
-# 🌍 Real-World Applications
-
-* Smart Agriculture
-* Precision Farming
-* Water Conservation
-* Greenhouse Monitoring
-* Crop Health Management
-* Sustainable Farming
-
----
-
-# 🚀 Future Enhancements
-
-* 🤖 AI-based irrigation prediction
-* 📱 Android/iOS application
-* ☁ Cloud deployment
-* 📡 Live sensor streaming
-* 📊 Advanced analytics
-* 🌐 Multi-language support
-* 🔔 SMS and email alerts
-* 🛰 Satellite weather integration
-
----
-
-# 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork this repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Push to your branch.
-5. Open a Pull Request.
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Madeshwaran**
 
-🎓 B.Tech Artificial Intelligence
-🏫 SRM Institute of Science and Technology
-
-📧 Email: **[maddy241306@gmail.com](mailto:maddy241306@gmail.com)**
-
-🌐 Portfolio: **https://madesh2247.github.io/portfolio-website/**
-
-💻 GitHub: **https://github.com/Madesh2247**
+- 🎓 B.Tech Artificial Intelligence
+- 🏫 SRM Institute of Science and Technology
+- 🌐 Portfolio: https://madesh2247.github.io/portfolio-website/
+- 💻 GitHub: https://github.com/Madesh2247
 
 ---
 
-# ⭐ Support
+## ⭐ Support
 
-If you found this project helpful:
+If you found this project useful:
 
-* ⭐ Star this repository
-* 🍴 Fork it
-* 🐞 Report issues
-* 💡 Suggest new features
-
-Your support motivates me to build more open-source projects.
+- ⭐ Star this repository
+- 🍴 Fork it
+- 🐛 Report issues
+- 💡 Suggest improvements
 
 ---
 
 <p align="center">
-
-Made with ❤️ by **Madeshwaran**
-
+Made with ❤️ by <b>Madeshwaran</b>
 </p>
